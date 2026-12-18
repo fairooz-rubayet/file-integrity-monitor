@@ -1,6 +1,6 @@
 # File Integrity Monitor (FIM)
 
-[![CI](https://github.com/jayemabu-spec/file-integrity-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/jayemabu-spec/file-integrity-monitor/actions/workflows/ci.yml)
+[![CI](https://github.com/fairooz-rubayet/file-integrity-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/fairooz-rubayet/file-integrity-monitor/actions/workflows/ci.yml)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
@@ -13,7 +13,7 @@ rewritten. Zero dependencies, pure stdlib Python.
 ## Quick start
 
 ```bash
-git clone https://github.com/jayemabu-spec/file-integrity-monitor.git
+git clone https://github.com/fairooz-rubayet/file-integrity-monitor.git
 cd file-integrity-monitor
 pip install -e ".[test]"
 
