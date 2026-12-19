@@ -4,7 +4,7 @@
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-**Tamper-evident directory baselines** — SHA-256 manifests of every file
+**Tamper-evident directory baselines**, SHA-256 manifests of every file
 (hash, size, mtime), symlink records without following them, content-change
 detection that separates real modifications from harmless timestamp touches,
 and optional HMAC-SHA256 signing so the baseline itself cannot be quietly
@@ -50,7 +50,7 @@ Key properties:
 - **Content-addressed:** a file counts as modified only when its SHA-256
   (or type/target for symlinks) changes. Pure `touch` operations land in
   `mtime_only`, reported but not treated as tampering.
-- **Symlinks are recorded, never followed** — a planted link or retargeted
+- **Symlinks are recorded, never followed**, a planted link or retargeted
   link shows up as its own entry; content outside the tree is untouched.
 - **Canonical signing:** the HMAC covers a sorted-keys, compact JSON form,
   so signatures are stable regardless of dict ordering; verification uses
